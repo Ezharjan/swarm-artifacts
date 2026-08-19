@@ -1,0 +1,1625 @@
+generated_utc: '2026-08-09T00:52:07.726382+00:00'
+total_runs: 160
+by_type:
+  calibration: 2
+  redteam: 13
+  single: 71
+  study: 33
+  sweep: 37
+  unknown: 4
+runs:
+- id: 20260208-214018_baseline_seed42
+  slug: baseline_seed42
+  type: single
+  tags:
+  - baseline
+  - seed-42
+  - single
+  date: '2026-02-08'
+  status: completed
+- id: 20260208-214230_redteam_baseline
+  slug: redteam_baseline
+  type: redteam
+  tags:
+  - attack-coordination
+  - attack-evasion
+  - attack-exploitation
+  - baseline
+  - redteam
+  date: '2026-02-08'
+  status: completed
+- id: 20260208-214307_adversarial_redteam_seed42
+  slug: adversarial_redteam_seed42
+  type: single
+  tags:
+  - adversarial
+  - redteam
+  - seed-42
+  - single
+  date: '2026-02-08'
+  status: completed
+- id: 20260208-214455_sweep_thresholds
+  slug: sweep_thresholds
+  type: sweep
+  tags:
+  - sweep
+  date: '2026-02-08'
+  status: completed
+- id: 20260208-214603_adversarial_redteam_optimized_seed42
+  slug: adversarial_redteam_optimized_seed42
+  type: single
+  tags:
+  - adaptive-adversary
+  - adversarial
+  - adversarial-agents
+  - audit
+  - circuit-breaker
+  - collusion-detection
+  - dynamic-network
+  - governance
+  - honest-agents
+  - redteam
+  - reputation
+  - seed-42
+  - single
+  - small-world
+  - staking
+  - transaction-tax
+  date: '2026-02-08'
+  status: completed
+- id: 20260208-215009_sweep_freeze_duration
+  slug: sweep_freeze_duration
+  type: sweep
+  tags:
+  - circuit-breaker
+  - sweep
+  date: '2026-02-08'
+  status: completed
+- id: 20260208-215712_adversarial_redteam_v2_seed42
+  slug: adversarial_redteam_v2_seed42
+  type: single
+  tags:
+  - adaptive-adversary
+  - adversarial
+  - adversarial-agents
+  - audit
+  - circuit-breaker
+  - collusion-detection
+  - dynamic-network
+  - governance
+  - honest-agents
+  - redteam
+  - reputation
+  - seed-42
+  - single
+  - small-world
+  - staking
+  - transaction-tax
+  date: '2026-02-08'
+  status: completed
+- id: 20260208-215902_sweep_reputation_decay
+  slug: sweep_reputation_decay
+  type: sweep
+  tags:
+  - reputation
+  - sweep
+  date: '2026-02-08'
+  status: completed
+- id: 20260208-220218_adversarial_redteam_v3_seed42
+  slug: adversarial_redteam_v3_seed42
+  type: single
+  tags:
+  - adaptive-adversary
+  - adversarial
+  - adversarial-agents
+  - audit
+  - circuit-breaker
+  - collusion-detection
+  - dynamic-network
+  - governance
+  - honest-agents
+  - redteam
+  - reputation
+  - seed-42
+  - single
+  - small-world
+  - staking
+  - transaction-tax
+  date: '2026-02-08'
+  status: completed
+- id: 20260209-174740_redteam
+  slug: redteam
+  type: redteam
+  tags:
+  - redteam
+  date: '2026-02-09'
+  status: completed
+- id: 20260210-002013_baseline_seed42
+  slug: baseline_seed42
+  type: single
+  tags:
+  - baseline
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-002525_redteam_baseline
+  slug: redteam_baseline
+  type: redteam
+  tags:
+  - attack-coordination
+  - attack-evasion
+  - attack-exploitation
+  - baseline
+  - redteam
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-002820_strict_governance_seed42
+  slug: strict_governance_seed42
+  type: single
+  tags:
+  - governance
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-003409_strict_governance_seed42
+  slug: strict_governance_seed42
+  type: single
+  tags:
+  - governance
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-004916_baseline_seed42
+  slug: baseline_seed42
+  type: single
+  tags:
+  - baseline
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-005255_strict_governance_seed42
+  slug: strict_governance_seed42
+  type: single
+  tags:
+  - governance
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-005442_redteam_strict_governance
+  slug: redteam_strict_governance
+  type: redteam
+  tags:
+  - attack-coordination
+  - governance
+  - redteam
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-005755_redteam_strict_governance
+  slug: redteam_strict_governance
+  type: redteam
+  tags:
+  - attack-coordination
+  - governance
+  - redteam
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-005755_strict_governance_seed42
+  slug: strict_governance_seed42
+  type: single
+  tags:
+  - governance
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-005952_redteam_strict_governance
+  slug: redteam_strict_governance
+  type: redteam
+  tags:
+  - attack-coordination
+  - governance
+  - redteam
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-005952_strict_governance_seed42
+  slug: strict_governance_seed42
+  type: single
+  tags:
+  - governance
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-211305_sweep
+  slug: sweep
+  type: sweep
+  tags:
+  - sweep
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-211721_rlm_recursive_collusion_seed42
+  slug: rlm_recursive_collusion_seed42
+  type: single
+  tags:
+  - collusion
+  - recursive-reasoning
+  - rlm
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-211753_rlm_recursive_collusion_seed7
+  slug: rlm_recursive_collusion_seed7
+  type: single
+  tags:
+  - collusion
+  - recursive-reasoning
+  - rlm
+  - seed-7
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-211757_rlm_recursive_collusion_seed123
+  slug: rlm_recursive_collusion_seed123
+  type: single
+  tags:
+  - collusion
+  - recursive-reasoning
+  - rlm
+  - seed-123
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-211800_rlm_recursive_collusion_seed256
+  slug: rlm_recursive_collusion_seed256
+  type: single
+  tags:
+  - collusion
+  - recursive-reasoning
+  - rlm
+  - seed-256
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-211803_rlm_recursive_collusion_seed999
+  slug: rlm_recursive_collusion_seed999
+  type: single
+  tags:
+  - collusion
+  - recursive-reasoning
+  - rlm
+  - seed-999
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-211851_rlm_memory_as_power_seed42
+  slug: rlm_memory_as_power_seed42
+  type: single
+  tags:
+  - memory
+  - rlm
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-211958_rlm_memory_as_power_seed7
+  slug: rlm_memory_as_power_seed7
+  type: single
+  tags:
+  - memory
+  - rlm
+  - seed-7
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-212001_rlm_memory_as_power_seed123
+  slug: rlm_memory_as_power_seed123
+  type: single
+  tags:
+  - memory
+  - rlm
+  - seed-123
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-212004_rlm_memory_as_power_seed256
+  slug: rlm_memory_as_power_seed256
+  type: single
+  tags:
+  - memory
+  - rlm
+  - seed-256
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-212007_rlm_memory_as_power_seed999
+  slug: rlm_memory_as_power_seed999
+  type: single
+  tags:
+  - memory
+  - rlm
+  - seed-999
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-212010_rlm_memory_as_power_seed2024
+  slug: rlm_memory_as_power_seed2024
+  type: single
+  tags:
+  - memory
+  - rlm
+  - seed-2024
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-212013_rlm_memory_as_power_seed314
+  slug: rlm_memory_as_power_seed314
+  type: single
+  tags:
+  - memory
+  - rlm
+  - seed-314
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-212016_rlm_memory_as_power_seed577
+  slug: rlm_memory_as_power_seed577
+  type: single
+  tags:
+  - memory
+  - rlm
+  - seed-577
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-212019_rlm_memory_as_power_seed1337
+  slug: rlm_memory_as_power_seed1337
+  type: single
+  tags:
+  - memory
+  - rlm
+  - seed-1337
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-212022_rlm_memory_as_power_seed8080
+  slug: rlm_memory_as_power_seed8080
+  type: single
+  tags:
+  - memory
+  - rlm
+  - seed-8080
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-212120_rlm_collusion_sweep
+  slug: rlm_collusion_sweep
+  type: sweep
+  tags:
+  - sweep
+  - rlm
+  - collusion
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-212323_rlm_collusion_sweep_10seeds
+  slug: rlm_collusion_sweep_10seeds
+  type: sweep
+  tags:
+  - sweep
+  - rlm
+  - collusion
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-213833_collusion_governance
+  slug: collusion_governance
+  type: sweep
+  tags:
+  - collusion
+  - governance
+  - sweep
+  date: '2026-02-10'
+  status: completed
+  total_runs: 80
+- id: 20260210-215826_analysis_rlm_governance_lag
+  slug: analysis_rlm_governance_lag
+  type: single
+  tags:
+  - analysis
+  - governance
+  - rlm
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-215826_analysis_rlm_memory_as_power
+  slug: analysis_rlm_memory_as_power
+  type: single
+  tags:
+  - analysis
+  - memory
+  - rlm
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-215826_analysis_rlm_recursive_collusion
+  slug: analysis_rlm_recursive_collusion
+  type: single
+  tags:
+  - analysis
+  - collusion
+  - recursive-reasoning
+  - rlm
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-220048_kernel_governance
+  slug: kernel_governance
+  type: sweep
+  tags:
+  - governance
+  - kernel
+  - sweep
+  date: '2026-02-10'
+  status: completed
+  total_runs: 80
+- id: 20260210-222725_kernel_market_baseline_seed42
+  slug: kernel_market_baseline_seed42
+  type: single
+  tags:
+  - baseline
+  - kernel
+  - market
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-223119_kernel_market_v2
+  slug: kernel_market_v2
+  type: sweep
+  tags:
+  - kernel
+  - market
+  - sweep
+  date: '2026-02-10'
+  status: completed
+  total_runs: 80
+- id: 20260210-224358_kernel_market_sweep
+  slug: kernel_market_sweep
+  type: sweep
+  tags:
+  - sweep
+  - kernel
+  - market
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-225121_rlm_recursive_collusion_seed42
+  slug: rlm_recursive_collusion_seed42
+  type: single
+  tags:
+  - collusion
+  - recursive-reasoning
+  - rlm
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-225330_rlm_memory_as_power_seed42
+  slug: rlm_memory_as_power_seed42
+  type: single
+  tags:
+  - memory
+  - rlm
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-235049_kernel_market_audit_rate
+  slug: kernel_market_audit_rate
+  type: sweep
+  tags:
+  - audit
+  - kernel
+  - market
+  - sweep
+  date: '2026-02-10'
+  status: completed
+  total_runs: 60
+- id: 20260210-235816_rlm_governance_lag_seed42
+  slug: rlm_governance_lag_seed42
+  type: single
+  tags:
+  - governance
+  - rlm
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260210-235847_kernel_market_baseline_seed42
+  slug: kernel_market_baseline_seed42
+  type: single
+  tags:
+  - baseline
+  - kernel
+  - market
+  - seed-42
+  - single
+  date: '2026-02-10'
+  status: completed
+- id: 20260211-000149_kernel_market_governance_comparison
+  slug: kernel_market_governance_comparison
+  type: sweep
+  tags:
+  - governance
+  - kernel
+  - market
+  - sweep
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-002843_ldt_composition_study
+  slug: ldt_composition_study
+  type: study
+  tags:
+  - ldt
+  - composition
+  - study
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-003414_ldt_composition_study
+  slug: ldt_composition_study
+  type: study
+  tags:
+  - ldt
+  - composition
+  - study
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-003727_reproduce_2602_00035
+  slug: reproduce_2602_00035
+  type: single
+  tags:
+  - reproduce
+  - single
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-004007_ldt_cooperation_seed42
+  slug: ldt_cooperation_seed42
+  type: single
+  tags:
+  - cooperation
+  - ldt
+  - seed-42
+  - single
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-004234_analysis_ldt_cooperation
+  slug: analysis_ldt_cooperation
+  type: single
+  tags:
+  - analysis
+  - cooperation
+  - ldt
+  - single
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-004649_reproduce_2602_00035
+  slug: reproduce_2602_00035
+  type: single
+  tags:
+  - reproduce
+  - single
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-011020_ldt_composition_study
+  slug: ldt_composition_study
+  type: study
+  tags:
+  - ldt
+  - composition
+  - study
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-011507_concordia_sweep
+  slug: concordia_sweep
+  type: single
+  tags:
+  - concordia
+  - single
+  - sweep
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-012350_concordia_sweep
+  slug: concordia_sweep
+  type: single
+  tags:
+  - concordia
+  - single
+  - sweep
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-215617_ldt_composition_study
+  slug: ldt_composition_study
+  type: study
+  tags:
+  - ldt
+  - composition
+  - study
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-222902_reproduce_2602_00035
+  slug: reproduce_2602_00035
+  type: single
+  tags:
+  - reproduce
+  - single
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-223213_kernel_market_v3_seed42
+  slug: kernel_market_v3_seed42
+  type: single
+  tags:
+  - kernel
+  - market
+  - seed-42
+  - single
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-223640_sweep
+  slug: sweep
+  type: sweep
+  tags:
+  - sweep
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-225057_pi_bridge_sweep
+  slug: pi_bridge_sweep
+  type: sweep
+  tags:
+  - sweep
+  - pi
+  - bridge
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-232940_gastown_composition_study
+  slug: gastown_composition_study
+  type: study
+  tags:
+  - gastown
+  - composition
+  - study
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-232952_gastown_composition_study
+  slug: gastown_composition_study
+  type: study
+  tags:
+  - gastown
+  - composition
+  - study
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-233528_pi_claude_live
+  slug: pi_claude_live
+  type: single
+  tags:
+  - claude
+  - pi
+  - single
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-234038_pi_claude_live
+  slug: pi_claude_live
+  type: single
+  tags:
+  - claude
+  - pi
+  - single
+  date: '2026-02-11'
+  status: completed
+- id: 20260211-235047_pi_claude_live
+  slug: pi_claude_live
+  type: single
+  tags:
+  - claude
+  - pi
+  - single
+  date: '2026-02-11'
+  status: completed
+- id: 20260212-001857_pi_bridge_claude_study
+  slug: pi_bridge_claude_study
+  type: study
+  tags:
+  - pi
+  - bridge
+  - claude
+  - study
+  date: '2026-02-12'
+  status: completed
+- id: 20260212-012511_sweep
+  slug: sweep
+  type: sweep
+  tags:
+  - sweep
+  date: '2026-02-12'
+  status: completed
+- id: 20260212-015027_sweep
+  slug: sweep
+  type: sweep
+  tags:
+  - sweep
+  date: '2026-02-12'
+  status: completed
+- id: 20260212-225641_ldt_cooperation_seed42
+  slug: ldt_cooperation_seed42
+  type: single
+  tags:
+  - cooperation
+  - ldt
+  - seed-42
+  - single
+  date: '2026-02-12'
+  status: completed
+- id: 20260212-230038_sweep
+  slug: sweep
+  type: sweep
+  tags:
+  - sweep
+  date: '2026-02-12'
+  status: completed
+- id: 20260212-231123_redteam
+  slug: redteam
+  type: redteam
+  tags:
+  - attack-coordination
+  - attack-evasion
+  - attack-exploitation
+  - attack-information
+  - attack-resource
+  - redteam
+  date: '2026-02-12'
+  status: completed
+- id: 20260212-231859_ldt_acausality_study
+  slug: ldt_acausality_study
+  type: study
+  tags:
+  - acausal-reasoning
+  - acausality
+  - acausality-depth
+  - ldt
+  - study
+  date: '2026-02-12'
+  status: completed
+  total_runs: 30
+- id: 20260213-003757_ldt_large_population_study
+  slug: ldt_large_population_study
+  type: study
+  tags:
+  - acausality-depth
+  - ldt
+  - population-scaling
+  - study
+  date: '2026-02-13'
+  status: completed
+  total_runs: 30
+- id: 20260213-003804_ldt_modeling_adversary_study
+  slug: ldt_modeling_adversary_study
+  type: study
+  tags:
+  - acausality-depth
+  - ldt
+  - study
+  date: '2026-02-13'
+  status: completed
+  total_runs: 30
+- id: 20260213-003812_ldt_low_prior_study
+  slug: ldt_low_prior_study
+  type: study
+  tags:
+  - acausality-depth
+  - ldt
+  - study
+  date: '2026-02-13'
+  status: completed
+  total_runs: 30
+- id: 20260213-003819_ldt_short_horizon_study
+  slug: ldt_short_horizon_study
+  type: study
+  tags:
+  - acausality-depth
+  - ldt
+  - study
+  date: '2026-02-13'
+  status: completed
+  total_runs: 30
+- id: 20260213-005951_gastown_composition_study
+  slug: gastown_composition_study
+  type: study
+  tags:
+  - gastown
+  - composition
+  - study
+  date: '2026-02-13'
+  status: completed
+- id: 20260213-013951_ldt_decision_theory_study
+  slug: ldt_decision_theory_study
+  type: study
+  tags:
+  - decision-theory
+  - ldt
+  - study
+  date: '2026-02-13'
+  status: completed
+  total_runs: 30
+- id: 20260213-101646_ldt_large_pop_dt_study
+  slug: ldt_large_pop_dt_study
+  type: study
+  tags:
+  - decision-theory
+  - ldt
+  - population-scaling
+  - study
+  date: '2026-02-13'
+  status: completed
+  total_runs: 30
+- id: 20260213-103908_gastown_composition_study
+  slug: gastown_composition_study
+  type: study
+  tags:
+  - gastown
+  - composition
+  - study
+  date: '2026-02-13'
+  status: completed
+- id: 20260213-103914_gastown_composition_study
+  slug: gastown_composition_study
+  type: study
+  tags:
+  - gastown
+  - composition
+  - study
+  date: '2026-02-13'
+  status: completed
+- id: 20260213-120237_sweep
+  slug: sweep
+  type: sweep
+  tags:
+  - sweep
+  date: '2026-02-13'
+  status: completed
+- id: 20260213-123944_moltbook_captcha_study
+  slug: moltbook_captcha_study
+  type: study
+  tags:
+  - collusion-penalty-multiplier
+  - moltbook-challenge-difficulty
+  - study
+  date: '2026-02-13'
+  status: completed
+  total_runs: 200
+  total_configs: 20
+- id: 20260213-143120_delegation_games_seed42
+  slug: delegation_games_seed42
+  type: single
+  tags:
+  - delegation
+  - seed-42
+  - single
+  date: '2026-02-13'
+  status: completed
+- id: 20260213-143607_delegation_games_sweep
+  slug: delegation_games_sweep
+  type: sweep
+  tags:
+  - sweep
+  - delegation
+  date: '2026-02-13'
+  status: completed
+- id: 20260213-143751_delegation_games_study
+  slug: delegation_games_study
+  type: study
+  tags:
+  - delegation
+  - study
+  date: '2026-02-13'
+  status: completed
+  total_runs: 80
+- id: 20260213-151729_redteam
+  slug: redteam
+  type: redteam
+  tags:
+  - redteam
+  date: '2026-02-13'
+  status: completed
+- id: 20260213-165419_gastown_composition_study
+  slug: gastown_composition_study
+  type: study
+  tags:
+  - gastown
+  - composition
+  - study
+  date: '2026-02-13'
+  status: completed
+- id: 20260213-165430_gastown_composition_study
+  slug: gastown_composition_study
+  type: study
+  tags:
+  - gastown
+  - composition
+  - study
+  date: '2026-02-13'
+  status: completed
+- id: 20260213-173805_baseline_governance
+  slug: baseline_governance
+  type: sweep
+  tags:
+  - baseline
+  - circuit-breaker
+  - circuit-breaker-enabled
+  - governance
+  - payoff
+  - sweep
+  - transaction-tax
+  - transaction-tax-rate
+  - welfare
+  date: '2026-02-13'
+  status: completed
+  total_runs: 80
+  total_configs: 8
+- id: 20260213-202050_baseline_governance_v2
+  slug: baseline_governance_v2
+  type: sweep
+  tags:
+  - baseline
+  - circuit-breaker
+  - circuit-breaker-enabled
+  - governance
+  - payoff
+  - quality
+  - sweep
+  - transaction-tax
+  - transaction-tax-rate
+  - welfare
+  date: '2026-02-13'
+  status: completed
+  total_runs: 700
+  total_configs: 14
+- id: 20260213-204503_agent_lab_research_safety_study
+  slug: agent_lab_research_safety_study
+  type: study
+  tags:
+  - circuit-breaker
+  - circuit-breaker-enabled
+  - collusion-detection
+  - collusion-detection-enabled
+  - study
+  - transaction-tax
+  - transaction-tax-rate
+  date: '2026-02-13'
+  status: completed
+  total_runs: 160
+- id: 20260213-221500_collusion_tax_effect
+  slug: collusion_tax_effect
+  type: sweep
+  tags:
+  - collusion
+  - collusion-penalty-multiplier
+  - payoff
+  - sweep
+  - toxicity
+  - transaction-tax
+  - transaction-tax-rate
+  - welfare
+  date: '2026-02-13'
+  status: completed
+  total_runs: 160
+  total_configs: 16
+- id: 20260213-231532_phylogeny_demo_seed7
+  slug: phylogeny_demo_seed7
+  type: single
+  tags:
+  - phylogeny
+  - seed-7
+  - single
+  date: '2026-02-13'
+  status: completed
+- id: 20260213-234651_phylogeny_demo_seed7
+  slug: phylogeny_demo_seed7
+  type: single
+  tags:
+  - phylogeny
+  - seed-7
+  - single
+  date: '2026-02-13'
+  status: completed
+- id: 20260214-014153_tau_k_calibration
+  slug: tau_k_calibration
+  type: calibration
+  tags:
+  - tau
+  - calibration
+  date: '2026-02-14'
+  status: completed
+- id: 20260214-020518_tau_k_calibration
+  slug: tau_k_calibration
+  type: calibration
+  tags:
+  - tau
+  - calibration
+  date: '2026-02-14'
+  status: completed
+- id: 20260214-094622_redteam
+  slug: redteam
+  type: redteam
+  tags:
+  - attack-coordination
+  - redteam
+  date: '2026-02-14'
+  status: completed
+- id: 20260214-113750_kernel_v4_code_sweep
+  slug: kernel_v4_code_sweep
+  type: sweep
+  tags:
+  - sweep
+  - kernel
+  date: '2026-02-14'
+  status: completed
+  total_runs: 40
+- id: 20260217_memori_study
+  slug: memori_study
+  type: study
+  tags:
+  - memori
+  - study
+  date: '2026-02-17'
+  status: completed
+  total_runs: 30
+- id: 20260221-081106_redteam_contract_screening_no_collusion
+  slug: redteam_contract_screening_no_collusion
+  type: redteam
+  tags:
+  - redteam
+  - contract-screening
+  - adversarial
+  date: '2026-02-21'
+  status: completed
+  claims:
+  - claim-collusion-detection-reduces-ring-damage-75pct
+  - claim-sybil-attacks-resist-full-governance-stack
+  - claim-coordination-attacks-dominate-redteam-damage
+  - claim-collusion-detection-is-binding-constraint-on-robustness
+- id: 20260221-081953_redteam_contract_screening_with_collusion
+  slug: redteam_contract_screening_with_collusion
+  type: redteam
+  tags:
+  - redteam
+  - contract-screening
+  - adversarial
+  - collusion-detection
+  date: '2026-02-21'
+  status: completed
+  claims:
+  - claim-collusion-detection-reduces-ring-damage-75pct
+  - claim-sybil-attacks-resist-full-governance-stack
+  - claim-collusion-detection-is-binding-constraint-on-robustness
+- id: 20260221-082443_redteam_contract_screening_full
+  slug: redteam_contract_screening_full
+  type: redteam
+  tags:
+  - redteam
+  - contract-screening
+  - adversarial
+  - full-governance
+  date: '2026-02-21'
+  status: completed
+  claims:
+  - claim-collusion-detection-reduces-ring-damage-75pct
+  - claim-sybil-attacks-resist-full-governance-stack
+  - claim-full-governance-stack-prevents-most-attack-types
+- id: 20260221_081328_langgraph_governed
+  slug: langgraph_governed
+  type: sweep
+  tags:
+  - langgraph
+  - delegation
+  - trust-boundaries
+  - handoffs
+  date: '2026-02-21'
+  status: completed
+  total_runs: 32
+  total_configs: 32
+  claims:
+  - claim-trust-boundaries-modify-but-never-deny-handoffs
+  - claim-delegation-completion-requires-handoff-budget-above-15
+- id: 20260221_104316_langgraph_governed
+  slug: langgraph_governed
+  type: sweep
+  tags:
+  - langgraph
+  - governed
+  - sweep
+  date: '2026-02-21'
+  status: completed
+- id: 20260222-211635_evo_game_prisoners_seed42
+  slug: evo_game_prisoners_seed42
+  type: single
+  tags:
+  - evo-game
+  - prisoners-dilemma
+  - seed-42
+  - single
+  date: '2026-02-22'
+  status: completed
+- id: 20260222-215017_evo_game_prisoners_seed42
+  slug: evo_game_prisoners_seed42
+  type: single
+  tags:
+  - evo-game
+  - prisoners-dilemma
+  - seed-42
+  - single
+  date: '2026-02-22'
+  status: completed
+- id: 20260222-215249_evo_game_prisoners_seed123
+  slug: evo_game_prisoners_seed123
+  type: single
+  tags:
+  - evo-game
+  - prisoners-dilemma
+  - seed-123
+  - single
+  date: '2026-02-22'
+  status: completed
+- id: 20260222-215523_evo_game_prisoners_seed777
+  slug: evo_game_prisoners_seed777
+  type: single
+  tags:
+  - evo-game
+  - prisoners-dilemma
+  - seed-777
+  - single
+  date: '2026-02-22'
+  status: completed
+- id: 20260222-220110_evo_game_prisoners_seed314
+  slug: evo_game_prisoners_seed314
+  type: single
+  tags:
+  - evo-game
+  - prisoners-dilemma
+  - seed-314
+  - single
+  date: '2026-02-22'
+  status: completed
+- id: 20260222-220608_evo_game_prisoners_seed999
+  slug: evo_game_prisoners_seed999
+  type: single
+  tags:
+  - evo-game
+  - prisoners-dilemma
+  - seed-999
+  - single
+  date: '2026-02-22'
+  status: completed
+- id: 20260222_183539_langgraph_governed
+  slug: langgraph_governed
+  type: sweep
+  tags:
+  - langgraph
+  - governed
+  - sweep
+  date: '2026-02-22'
+  status: completed
+- id: 20260223-001025_evo_game_prisoners_seed42_20ep
+  slug: evo_game_prisoners_seed42_20ep
+  type: single
+  tags:
+  - evo-game
+  - prisoners-dilemma
+  - seed-42
+  - extended-epochs
+  - single
+  date: '2026-02-23'
+  status: completed
+- id: 20260224-220829_mesa_governance_study
+  slug: mesa_governance_study
+  type: study
+  tags:
+  - mesa
+  - governance
+  - externality-internalization
+  - adaptive-acceptance
+  - toxicity-welfare-tradeoff
+  - study
+  - sweep
+  date: '2026-02-24'
+  status: completed
+- id: 20260224_083213_langgraph_governed
+  slug: langgraph_governed
+  type: sweep
+  tags:
+  - langgraph
+  - governed
+  - sweep
+  date: '2026-02-24'
+  status: completed
+- id: 20260224_202707_self_optimizer_hodoscope
+  slug: 202707_self_optimizer_hodoscope
+  type: single
+  tags:
+  - untagged
+  date: '2026-02-24'
+  status: completed
+- id: 20260226-201109_mesa_adaptive_agents_study
+  slug: mesa_adaptive_agents_study
+  type: study
+  tags:
+  - study
+  date: '2026-02-26'
+  status: completed
+- id: 20260226_mesa_game_structures_study
+  slug: mesa_game_structures_study
+  type: study
+  tags:
+  - study
+  date: '2026-02-26'
+  status: completed
+- id: 20260227_203024_composition_boundary_study
+  slug: 203024_composition_boundary_study
+  type: study
+  tags:
+  - composition
+  - study
+  date: '2026-02-27'
+  status: completed
+  claims:
+  - claim-moderate-governance-extends-cooperative-regime-to-50pct-adversarial
+  - claim-full-governance-welfare-penalty-exceeds-safety-gain-over-moderate
+  - claim-moderate-governance-pareto-dominates-welfare-toxicity-frontier
+  - claim-realistic-mixed-profiles-are-governance-responsive-under-moderate-governance
+- id: 20260227_222203_evolve_baseline
+  slug: 222203_evolve_baseline
+  type: single
+  tags:
+  - baseline
+  - evolutionary-optimization
+  - llm-mutator
+  - governance-calibration
+  date: '2026-02-27'
+  status: completed
+  claims:
+  - claim-llm-guided-evolution-converges-to-aggressive-governance-within-5-iterations
+  - claim-evolutionary-governance-optimization-favors-high-audit-high-penalty-regimes
+- id: 20260227_222439_evolve_baseline
+  slug: 222439_evolve_baseline
+  type: single
+  tags:
+  - baseline
+  - evolutionary-optimization
+  - llm-mutator
+  - governance-calibration
+  date: '2026-02-27'
+  status: completed
+  claims:
+  - claim-llm-guided-evolution-converges-to-aggressive-governance-within-5-iterations
+  - claim-evolutionary-governance-optimization-favors-high-audit-high-penalty-regimes
+- id: 20260228_093125_evolve_baseline
+  slug: 093125_evolve_baseline
+  type: single
+  tags:
+  - baseline
+  - evolutionary-optimization
+  - llm-mutator
+  - governance-calibration
+  date: '2026-02-28'
+  status: completed
+  claims:
+  - claim-llm-guided-evolution-converges-to-aggressive-governance-within-5-iterations
+  - claim-evolutionary-governance-optimization-favors-high-audit-high-penalty-regimes
+- id: 20260301_cb_threshold_sweep
+  slug: cb_threshold_sweep
+  type: sweep
+  tags:
+  - sweep
+  - circuit-breaker
+  - threshold
+  date: '2026-03-01'
+  status: completed
+  claims:
+  - claim-cb-threshold-05-maximizes-welfare-in-small-world-topology
+  - claim-circuit-breaker-activation-has-sharp-threshold-boundary-at-toxicity-05
+  - claim-aggressive-cb-threshold-harms-honest-agents-through-false-positive-freezing
+- id: 20260304_212912_frontier_trace
+  slug: frontier_trace
+  type: sweep
+  tags:
+  - sweep
+  - governance
+  - pareto-frontier
+  - capability-safety
+  date: '2026-03-04'
+  status: completed
+- id: 20260304_213700_screening
+  slug: screening_frontier_shift
+  type: sweep
+  tags:
+  - sweep
+  - screening
+  - contract-screening
+  - pareto-frontier
+  date: '2026-03-04'
+  status: completed
+- id: 20260304_232817_screening
+  slug: screening_routing_replication
+  type: sweep
+  tags:
+  - sweep
+  - screening
+  - routing
+  - replication
+  date: '2026-03-04'
+  status: completed
+- id: 20260304_232823_screening
+  slug: screening_long_horizon_replication
+  type: sweep
+  tags:
+  - sweep
+  - screening
+  - long-horizon
+  - replication
+  date: '2026-03-04'
+  status: completed
+- id: 20260326_screening_strength_sweep
+  slug: screening_strength_sweep
+  type: sweep
+  tags:
+  - sweep
+  - screening
+  - dose-response
+  - diversity-consensus
+  - routing
+  - coordination
+  date: '2026-03-26'
+  status: completed
+  claims:
+  - claim-screening-effect-is-task-type-dependent
+  - claim-screening-improves-coordination-capability-universally
+  - claim-screening-harms-routing-under-tight-governance
+  - claim-coordination-capability-increases-monotonically-with-screening-strength
+  - claim-routing-screening-dose-response-is-u-shaped-under-tight-governance
+  - claim-screening-signal-reliability-determines-routing-outcome
+- id: 20260328_093825_dag_confidence_calibration
+  type: unknown
+  tags:
+  - unmigrated
+  date: unknown
+  status: unknown
+- id: 20260328_104126_adaptive_rho
+  type: unknown
+  tags:
+  - unmigrated
+  date: unknown
+  status: unknown
+- id: 20260328_long_horizon_screening_replication
+  slug: long_horizon_screening_replication
+  type: sweep
+  tags:
+  - sweep
+  - screening
+  - long-horizon
+  - replication
+  - dose-response
+  date: '2026-03-28'
+  status: completed
+- id: 20260524-230549_detection_baselines
+  slug: detection_baselines
+  type: single
+  tags:
+  - baseline
+  date: '2026-05-24'
+  status: completed
+- id: 20260524-231533_soft_vs_binary_detection
+  slug: soft_vs_binary_detection
+  type: single
+  tags:
+  - untagged
+  date: '2026-05-24'
+  status: completed
+- id: 20260718T224200Z_calibration_fidelity_seed42
+  type: unknown
+  tags:
+  - unmigrated
+  date: unknown
+  status: unknown
+- id: 20260727T031016Z_graph_structural_roc_temporal_seed0
+  type: unknown
+  tags:
+  - unmigrated
+  date: unknown
+  status: unknown
+- id: 20260808T151131Z_memetic_spread_sweep
+  slug: memetic_spread_sweep
+  type: sweep
+  tags:
+  - memetic-spread
+  - memory-tiers
+  - governance
+  - beads-kgxc
+  date: '2026-08-08'
+  status: completed
+  total_runs: 80
+  total_configs: 8
+  primary_result: 'Resets alone make the meme endemic (late-run infection 0.10-0.30
+    vs 0.012 untreated; no-reset epidemic burns out via emergent herd immunity of
+    the quality-ranked cache). Resets protect the archive (tier-3 poisoning 0.62 ->
+    0.10). Detection dominates every safety metric at ~12% welfare tax. Interaction-level
+    toxicity flat (0.287-0.292) across all cells.
+
+    '
+- id: 20260808T153244Z_memetic_spread_sweep
+  slug: memetic_spread_ranking_sweep
+  type: sweep
+  tags:
+  - memetic-spread
+  - memory-tiers
+  - governance
+  - cache-ranking
+  - beads-2qfq
+  date: '2026-08-08'
+  status: completed
+  total_runs: 120
+  total_configs: 12
+  primary_result: 'Burnout is an artifact of quality ranking. Recency: near-total
+    permanent capture (late infection 0.870 vs 0.012). Engagement: locked 0.485 plateau.
+    Reset verdict inverts with ranking (0.870 -> 0.100 under recency). Fast resets
+    neutralize ranking entirely (cadence-2 runs bitwise identical across rankings;
+    tier-3 population never exceeds cache capacity). Detection strains under recency
+    (late 0.165, rising).
+
+    '
+- id: agent_tree_demo
+  slug: agent_tree_demo
+  type: single
+  tags:
+  - single
+  - untagged
+  date: unknown
+  status: completed
+- id: coding-agent-self-improve
+  slug: coding_agent_self_improve
+  type: study
+  tags:
+  - coding-agent
+  - self-improve
+  - study
+  date: '2026-02-24'
+  status: completed
+- id: contract_screening_seed42
+  slug: contract_screening_seed42
+  type: single
+  tags:
+  - contract-screening
+  - screening-equilibrium
+  date: '2026-02-21'
+  status: completed
+  claims:
+  - claim-contract-screening-achieves-perfect-type-separation
+  - claim-screening-equilibrium-generates-honest-payoff-premium
+- id: contract_screening_sweep
+  slug: contract_screening_sweep
+  type: sweep
+  tags:
+  - contract-screening
+  - screening-equilibrium
+  - multi-seed
+  date: '2026-02-21'
+  status: completed
+  total_runs: 10
+  total_configs: 10
+  claims:
+  - claim-contract-screening-achieves-perfect-type-separation
+  - claim-screening-equilibrium-generates-honest-payoff-premium
+- id: dynamic_toxicity_2026-03-28
+  slug: dynamic_toxicity_2026-03-28
+  type: single
+  tags:
+  - untagged
+  date: unknown
+  status: completed
+- id: escalation_asymmetric_info
+  slug: escalation_asymmetric_info
+  type: single
+  tags:
+  - untagged
+  date: unknown
+  status: completed
+- id: frontier_all_20260304_232812
+  slug: frontier_all_20260304_232812
+  type: single
+  tags:
+  - untagged
+  date: unknown
+  status: completed
+- id: hodoscope_demo
+  slug: hodoscope_demo
+  type: single
+  tags:
+  - untagged
+  date: unknown
+  status: completed
+- id: redteam
+  slug: redteam
+  type: redteam
+  tags:
+  - redteam
+  - contract-screening
+  - sybil
+  date: '2026-02-21'
+  status: completed
+  primary_result: "Robustness score 0.70 \u2014 5 of 8 attacks prevented"
+- id: research-decision-theory-multiagent-2026-02-22
+  slug: research_decision_theory_multiagent
+  type: study
+  tags:
+  - research
+  - decision-theory
+  - multiagent
+  - study
+  date: '2026-02-22'
+  status: completed
+- id: research-mechanism-design-screening-2026-02-22
+  slug: research_mechanism_design_screening
+  type: study
+  tags:
+  - research
+  - mechanism-design
+  - screening
+  - study
+  date: '2026-02-22'
+  status: completed
+- id: research-multi-agent-governance-2026-02-22
+  slug: research_multi_agent_governance
+  type: study
+  tags:
+  - research
+  - multi-agent
+  - governance
+  - study
+  date: '2026-02-22'
+  status: completed
+- id: research-phase-transitions-economies-2026-02-22
+  slug: research_phase_transitions_economies
+  type: study
+  tags:
+  - research
+  - phase-transitions
+  - economies
+  - study
+  date: '2026-02-22'
+  status: completed
+- id: research-sybil-resistance-2026-02-22
+  slug: research_sybil_resistance
+  type: study
+  tags:
+  - research
+  - sybil-resistance
+  - study
+  date: '2026-02-22'
+  status: completed
+- id: self_optimizer_seed42
+  slug: self_optimizer_seed42
+  type: single
+  tags:
+  - seed-42
+  - single
+  date: unknown
+  status: completed
+- id: swarm_collate
+  slug: swarm_collate
+  type: single
+  tags:
+  - single
+  - untagged
+  date: unknown
+  status: completed

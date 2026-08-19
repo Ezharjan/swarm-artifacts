@@ -1,0 +1,21 @@
+{
+  "iterations_completed": 1,
+  "files_examined": [],
+  "audit_score_trend": [],
+  "red_team_breaks": 1,
+  "axes_touched": {
+    "security": 0,
+    "performance": 0,
+    "architecture": 0,
+    "test_coverage": 0,
+    "ux_cli": 0,
+    "prompt_engineering": 0,
+    "observability": 1
+  },
+  "capability_delta_log": [],
+  "test_count_trend": [],
+  "token_cost_per_iteration": [
+    155645
+  ],
+  "next_seeds": []
+}
